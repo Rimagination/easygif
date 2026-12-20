@@ -9,9 +9,11 @@
 
 # EasyGIF
 
-想让一张图片动起来，却不知道动作怎么设计、提示词怎么写，最后还总是卡顿、变形或发不出去？
+**用 Codex 从图片或文字描述生成 GIF 动图。** 可以指定哪些部分动、哪些保持静止，以及循环时的衔接方式。先看[手绘猫打哈欠的样例](gallery/cat-yawn-handdrawn.gif)。
 
-EasyGIF 只需要一句话：它会自己设计自然动作，保持主体和画面一致，自动选择合适的制作路线，并交付可以直接发送的 GIF。
+**Create animated GIFs from a still image or a text prompt.** Describe the movement and the parts that should stay still. Install the [Codex skill](SKILL.md) using the command below. The basic workflow uses Python and Pillow, and video-based workflows also need FFmpeg.
+
+> Animate only the steam above the mug. Keep the cup and background still, loop the motion smoothly and report the final file size.
 
 ## 一分钟开始
 
