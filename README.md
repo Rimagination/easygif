@@ -9,11 +9,17 @@
 
 # EasyGIF
 
+**简体中文** · [English](./README.en.md)
+
 **用 Codex 从图片或文字描述生成 GIF 动图。** 可以指定哪些部分动、哪些保持静止，以及循环时的衔接方式。先看[手绘猫打哈欠的样例](gallery/cat-yawn-handdrawn.gif)。
 
-**Create animated GIFs from a still image or a text prompt.** Describe the movement and the parts that should stay still. Install the [Codex skill](SKILL.md) using the command below. The basic workflow uses Python and Pillow, and video-based workflows also need FFmpeg.
+[一分钟开始](#一分钟开始) · [用参考图](#案例二有参考图) · [微信交付](#微信交付) · [技能说明](SKILL.md)
 
-> Animate only the steam above the mug. Keep the cup and background still, loop the motion smoothly and report the final file size.
+<p align="center">
+  <img src="gallery/cat-yawn-handdrawn.gif" alt="手绘猫猫打哈欠 GIF" width="240">
+</p>
+
+[下载猫猫打哈欠 GIF](gallery/cat-yawn-handdrawn.gif)
 
 ## 一分钟开始
 
@@ -35,13 +41,9 @@ git clone https://github.com/Rimagination/easygif.git ~/.codex/skills/easygif
 做一个手绘猫猫打哈欠的gif
 ```
 
-<p align="center">
-  <img src="gallery/cat-yawn-handdrawn.gif" alt="手绘猫猫打哈欠 GIF" width="240">
-</p>
-
-[下载猫猫打哈欠 GIF](gallery/cat-yawn-handdrawn.gif)
-
 EasyGIF 会根据这句话自行确定主体参考、动作节奏和交付路线。
+
+检查循环的首尾两帧，确认打哈欠的动作自然接回起始姿势。
 
 ## 案例二：有参考图
 
@@ -50,7 +52,7 @@ EasyGIF 会根据这句话自行确定主体参考、动作节奏和交付路线
 ### 微信表情包：袋熊挠屁股后看镜头
 
 ```text
-我希望你基于这个图生成一个袋熊边挠屁股变看镜头的gif，同一只动物、同一机位、同一背景，只改变眼睛、草叶和身体的轻微动作。
+我希望你基于这个图生成一个袋熊挠完屁股后看向镜头的gif，同一只动物、同一机位、同一背景，只改变眼睛、草叶和身体的轻微动作。
 ```
 
 <p align="center">
@@ -68,6 +70,14 @@ EasyGIF 会锁定参考图中的主体、机位和背景，再生成和压缩最
 <p align="center">
   <img src="gallery/cinematic-light-sweep.gif" alt="电影感光束扫过城市 GIF" width="480">
 </p>
+
+### 局部动作
+
+附上一张杯子的照片，试试把运动限制在小范围内。
+
+```text
+让杯子上方的蒸汽缓慢升起，杯子和背景保持静止。做成无缝循环，并告诉我导出文件的大小。
+```
 
 ## 微信交付
 
