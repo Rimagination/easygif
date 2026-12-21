@@ -7,6 +7,8 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/LICENSE-MIT-FF6699?style=for-the-badge&labelColor=555555"></a>
 </p>
 
+<div align="center">
+
 # EasyGIF
 
 **简体中文** · [English](./README.en.md)
@@ -14,6 +16,8 @@
 **用 Codex 从图片或文字描述生成 GIF 动图。** 可以指定哪些部分动、哪些保持静止，以及循环时的衔接方式。先看[手绘猫打哈欠的样例](gallery/cat-yawn-handdrawn.gif)。
 
 [一分钟开始](#一分钟开始) · [用参考图](#案例二有参考图) · [微信交付](#微信交付) · [技能说明](SKILL.md)
+
+</div>
 
 <p align="center">
   <img src="gallery/cat-yawn-handdrawn.gif" alt="手绘猫猫打哈欠 GIF" width="240">

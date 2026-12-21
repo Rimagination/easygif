@@ -7,6 +7,8 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/LICENSE-MIT-FF6699?style=for-the-badge&labelColor=555555"></a>
 </p>
 
+<div align="center">
+
 # EasyGIF
 
 [简体中文](./README.md) · **English**
@@ -14,6 +16,8 @@
 **Create animated GIFs from a still image or a text prompt in Codex.** Describe the movement, the parts that should stay still and how the last frame should connect to the first.
 
 [Quick start](#quick-start) · [Animate a photo](#animate-a-photo) · [WeChat delivery](#wechat-delivery) · [Skill instructions](SKILL.md)
+
+</div>
 
 <p align="center">
   <img src="gallery/cat-yawn-handdrawn.gif" alt="A hand-drawn cat yawning" width="240">
